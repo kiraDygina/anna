@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+
+body{font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+background-color: rgba(223, 169, 169, 0.3);}
+
+
+
+nav a{text-decoration: none;
+color: black;
+font-size:20px ;
+font-weight: 900;
+cursor: pointer;
+transition:2.5s;}
+
+nav a:hover{color:lightblue;
+text-shadow: 1px 1px 1px grey;
+transition:1.5s;}
+
+nav{display: flex;
+justify-content:space-around ;
+align-items: center;
+}
+
+header{background-color:  #C08552;
+padding: -1px;
+border-radius: 10px;}
+
+
+
+h2{text-align: center;
+font-size: 50px;}
+
+
+.logo{width: 300px;
+height: 150px;}
+
+img{border-radius: 30px;
+height: 800px;}
+
+
+.vuk{display: flex;
+justify-content: space-around;
+align-items: center;}
+
+
+
+
+.text{line-height: 40px;
+font-size: 30px;
+font-style: italic;}
+
+
+
+
+.imgi{height: 300px;
+width: 200px;
+}
+
+
+
+
+.vany{display: flex;
+justify-content: center;
+gap: 50px;
+}
+
+
+.vany div{text-align: center;
+font-size: 15px;
+}
+
+
+footer{background-color: gray;
+height:200px;
+width: 100%;
+font-style: italic;
+border-radius: 15px;
+padding: 15px;
+}
+
+
+.ggg{height: 40px;
+width: 40px;
+
+margin-right: 20px;
+}
+
+
+
+
+p{font-size: 30px;}
+
+
+
+
+.vany img:hover{border: 7px inset brown;
+transition: 1.5s;}
